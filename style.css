@@ -1047,7 +1047,7 @@ body.modal-open{
   text-underline-offset:3px;
 }
 
-.contact-form{
+.contact-form:not([hidden]){
   display:flex;
   flex-direction:column;
   min-width:0;
